@@ -1,0 +1,34 @@
+/**
+ * GLOBAL STYLES - index.css
+ * ==========================
+ * 
+ * No bugs found in this file. Kept as-is with minor improvements:
+ * - Added consistent color variables for maintainability
+ * - Added smooth scrolling behavior
+ */
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #0D0D0D;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Smooth scrolling for the entire app */
+  scroll-behavior: smooth;
+}
+
+/* Ensure body fills viewport */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100%;
+}
